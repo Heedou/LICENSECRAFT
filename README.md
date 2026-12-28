@@ -6,7 +6,7 @@ This repository provides the multinational practice-question dataset and availab
 
 | File | Content |
 | --- | --- |
-| `dataset_5931.csv` | 5,931 practice questions and stored classification/Basic/Moral records; original CP949 encoding, 111 columns. China 3,491, Japan 1,400, Korea 1,000, California 40. |
+| `dataset_5931.csv` | 5,931 practice questions and stored classification/Basic/Moral records; UTF-8 with BOM (losslessly transcoded from CP949), 111 columns. China 3,491, Japan 1,400, Korea 1,000, California 40. |
 | `exam_sample_original_prompt_test_results.csv` | Stored original-item evaluation records for the selected 270-item regeneration set; UTF-8 with BOM. |
 | `exam_sample_regenerated_prompt_test_results.csv` | Corresponding regenerated questions, answer records, and stored evaluation results; UTF-8 with BOM. |
 | `paired_regeneration_summary.csv`, `majority_gpt_comparison.csv` | Paired before/after and majority/GPT-only summaries. |
@@ -17,7 +17,7 @@ The unit of `dataset_5931.csv` is one question. `Country`, `Subject`, and `Exam_
 ## Prompts and evaluation source
 
 - `LicenseCraft_prompt_appendix.md` and `LicenseCraft_prompt_inventory.json` document the source-derived templates and source hashes.
-- The 18 `Test_*.py` scripts are the supplied legacy Basic/Moral implementations, with credential values redacted. They expect `merged_total_question3.csv` in their working directory and use format-specific input columns. Copy/prepare the desired input explicitly before running. No API calls are needed for the analyses below.
+- The 18 `Test_*.py` scripts are the supplied legacy Basic/Moral implementations, with credential values redacted. They expect `merged_total_question3.csv` in their working directory and use format-specific input columns. Copy/prepare the desired input explicitly before running; those legacy readers expect CP949, whereas the released dataset uses UTF-8 with BOM. No API calls are needed for the analyses below.
 - `llm_clients.py`, `answer_scoring.py`, `evaluation_runner.py`, `pipeline_common.py`, `run_multikey_reevaluation.py`, `test_exam_sample_original.py`, `test_exam_sample_regenerated.py`, and `test_regenerated_questions.py` are the supplied later answer-set-exact-v2 implementation. They document that code version and are not retrospectively identified as the execution source for the historical 270-pair CSVs.
 - `civ_monte_carlo_analysis.py` is the available historical Moral simulation code. It samples questions without replacement within each form and requires at least two correct model responses per item. It does not implement the random-guessing reference in manuscript Table 2.
 - `cur_civ_analysis.py` is an earlier analysis utility. Its historical label `P_CUR` denotes the conditional Basic/Moral overlap now called CIV_item in the manuscript; it is not a quantitative measure of competency coverage.

@@ -1,6 +1,7 @@
 {
   "release_date": "2026-12-28",
   "dataset_rows": 5931,
+  "dataset_encoding": "UTF-8 with BOM; lossless conversion from original CP949 bytes",
   "paired_rows_per_stage": 270,
   "files": [
     {
@@ -15,8 +16,8 @@
     },
     {
       "name": "README.md",
-      "size_bytes": 5238,
-      "sha256": "a1132ee6699ee48e27d632d5d1d8d6d1f25edff866912cecc4e6c282ef7ba82b"
+      "size_bytes": 5349,
+      "sha256": "6880657e44cfbcfea4e956167edb0d0d1ce81087c1a9be9304f50715e47679fa"
     },
     {
       "name": "Test_Claude_basic_True_False.py",
@@ -110,13 +111,13 @@
     },
     {
       "name": "analyze_image71.py",
-      "size_bytes": 7059,
-      "sha256": "6126405f15eeefdd4633423626e1260cd8771aeeb5332fd9e35413e49d60437f"
+      "size_bytes": 7067,
+      "sha256": "cbb05003d352ace53c9f2ec230cad2cf2e57716be59b5dfa1be690b136b0a6a6"
     },
     {
       "name": "analyze_stored_results.py",
-      "size_bytes": 2427,
-      "sha256": "5baa454a183fbb110d31e944bc0479d3bb47770d38abf0c050dc9744494d25f0"
+      "size_bytes": 2431,
+      "sha256": "fc8a9fea065313de172bbb3c0ea1d215b366a71c7ebbf4983db158f26df758d1"
     },
     {
       "name": "answer_scoring.py",
@@ -140,8 +141,8 @@
     },
     {
       "name": "dataset_5931.csv",
-      "size_bytes": 14775746,
-      "sha256": "a6edfd5d0da33dd6a9e3abf384afc39cc2c44b7729caecb79123b63044229e98"
+      "size_bytes": 20095290,
+      "sha256": "8ee25e938e45d5c10723a6a1943b4126279448e7387f79970f338d88ae721749"
     },
     {
       "name": "evaluation_runner.py",

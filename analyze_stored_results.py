@@ -25,7 +25,7 @@ def main():
     ap.add_argument('--out', type=Path, default=Path('reproduced'))
     args = ap.parse_args(); args.out.mkdir(parents=True, exist_ok=True)
     root = Path(__file__).resolve().parent
-    full = pd.read_csv(root/'dataset_5931.csv', encoding='cp949')
+    full = pd.read_csv(root/'dataset_5931.csv', encoding='utf-8-sig')
     providers = ['gpt-4o', 'gemini', 'claude']
     result = summarize(full, [f'basic_test_result_{p}' for p in providers], [f'moral_test_result_{p}' for p in providers], 'Country')
     result.to_csv(args.out/'full_pool_stored_metrics.csv', index=False)
