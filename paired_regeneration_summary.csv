@@ -1,0 +1,5 @@
+Country,N,revised,core_candidates,Basic_before,Basic_after,Moral_before,Moral_after,any_change,target_transition
+Korea,40,40,39,40,38,39,32,11,8
+China,100,100,95,98,96,93,80,26,16
+Japan,90,90,56,82,88,88,77,20,8
+U.S.,40,40,11,38,37,33,31,12,3

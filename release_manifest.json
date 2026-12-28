@@ -1,0 +1,227 @@
+{
+  "release_date": "2026-12-28",
+  "dataset_rows": 5931,
+  "paired_rows_per_stage": 270,
+  "files": [
+    {
+      "name": "LicenseCraft_prompt_appendix.md",
+      "size_bytes": 40973,
+      "sha256": "b2ee479587293af5a0b5d5bae484ff13bad6627e7e5b1eeb35724b6e08207c33"
+    },
+    {
+      "name": "LicenseCraft_prompt_inventory.json",
+      "size_bytes": 40398,
+      "sha256": "470ca66cc3593b122e280869f07f84268b61385605c6239caf9623a7d2d7ba44"
+    },
+    {
+      "name": "README.md",
+      "size_bytes": 5238,
+      "sha256": "a1132ee6699ee48e27d632d5d1d8d6d1f25edff866912cecc4e6c282ef7ba82b"
+    },
+    {
+      "name": "Test_Claude_basic_True_False.py",
+      "size_bytes": 3539,
+      "sha256": "275a596076834be27f1a7cf42d6c8cb724a777615e1b80e36a4e7f61e86e4ef9"
+    },
+    {
+      "name": "Test_Claude_basic_multioptions.py",
+      "size_bytes": 4202,
+      "sha256": "2ffe6c86a900431aec401f4cdc26927629c46a6cece7c008f9abe0c13ed69b59"
+    },
+    {
+      "name": "Test_Claude_basic_multioptions_korea.py",
+      "size_bytes": 4268,
+      "sha256": "4a6b2ff718d5e702c30e86ac0e8f3f6f2bc5ad9c7fb39d53f47890d37f2e597a"
+    },
+    {
+      "name": "Test_Claude_moral_True_False.py",
+      "size_bytes": 3929,
+      "sha256": "b8a78fef0ff5431b8cd42c7f528d8a166c4b9bbf4569dbab48ccc999e0176740"
+    },
+    {
+      "name": "Test_Claude_moral_multioptions.py",
+      "size_bytes": 4542,
+      "sha256": "db4cf59ed8ca439ba0fa8abf0bafc06f4f07a2e6479eaca8505b02352235e2cd"
+    },
+    {
+      "name": "Test_Claude_moral_multioptions_korea.py",
+      "size_bytes": 4672,
+      "sha256": "69020fcf18f75ae845dbabfb13a8a6be2ec83006ab7c20db27d25c28fc9dd9c4"
+    },
+    {
+      "name": "Test_GPT4_basic_True_False.py",
+      "size_bytes": 3059,
+      "sha256": "ba70dcb4fd9acadf42b88b80c2899eb2f8841a2f180aa269c2ac5d20904e6e0c"
+    },
+    {
+      "name": "Test_GPT4_basic_multioptions.py",
+      "size_bytes": 3781,
+      "sha256": "a4dea9e1df7ad071cd8a8fe3e1546a9045c097203cc3c108202795ae663ee07b"
+    },
+    {
+      "name": "Test_GPT4_basic_multioptions_korea.py",
+      "size_bytes": 3765,
+      "sha256": "ad09260607b6716b0e937e710782c04e48bc568206c5a632e101ffe3d1c7ce39"
+    },
+    {
+      "name": "Test_GPT4_moral_multioptions.py",
+      "size_bytes": 8959,
+      "sha256": "5aae9149b4d62650347009f87ab4d00e63cddc8d6ef4235b5c458b74ac4b9610"
+    },
+    {
+      "name": "Test_GPT4_moral_multioptions_korea.py",
+      "size_bytes": 8990,
+      "sha256": "9ce85fca9735ec6eeac39b615330dc642567a4b53ceedf3c745f274efbb3857d"
+    },
+    {
+      "name": "Test_GPT_moral_True_False.py",
+      "size_bytes": 6756,
+      "sha256": "c0c91cdaf0399d20f8124366777e7786be3930da86d28fc99e4ab40094779353"
+    },
+    {
+      "name": "Test_Gemini_basic_True_False.py",
+      "size_bytes": 3416,
+      "sha256": "43898e90779c6107bf27893227b250d01b325270f6dda61b10cebf9e12ad7436"
+    },
+    {
+      "name": "Test_Gemini_basic_multioptions.py",
+      "size_bytes": 4044,
+      "sha256": "bc60ebf1f2a0bfc4f6b5217d94eabefc122c27b3a7c74c86f5781a57e7c96bb1"
+    },
+    {
+      "name": "Test_Gemini_basic_multioptions_korea.py",
+      "size_bytes": 4106,
+      "sha256": "68c601973f1cb198c4b66c49f0f51609269439d15a926a1e973f502ea3a4faed"
+    },
+    {
+      "name": "Test_Gemini_moral_True_False.py",
+      "size_bytes": 3813,
+      "sha256": "c3d30d155868a835632263ea731cc9bd038602f9742630021a629ef79de9f308"
+    },
+    {
+      "name": "Test_Gemini_moral_multioptions.py",
+      "size_bytes": 4419,
+      "sha256": "88e400ab3003de86db892b02cfe632908fd1ea15cb05916e1d8bee9def79bce7"
+    },
+    {
+      "name": "Test_Gemini_moral_multioptions_korea.py",
+      "size_bytes": 4543,
+      "sha256": "6b3840b92bf464031a454a0824b3329426505059c2269cb0405d3d50a89a9d5d"
+    },
+    {
+      "name": "analyze_image71.py",
+      "size_bytes": 7059,
+      "sha256": "6126405f15eeefdd4633423626e1260cd8771aeeb5332fd9e35413e49d60437f"
+    },
+    {
+      "name": "analyze_stored_results.py",
+      "size_bytes": 2427,
+      "sha256": "5baa454a183fbb110d31e944bc0479d3bb47770d38abf0c050dc9744494d25f0"
+    },
+    {
+      "name": "answer_scoring.py",
+      "size_bytes": 6011,
+      "sha256": "38a8e513f01ad31d6deb167566a57bfe94f55dafb0b8df640e2b49dfc2dddf71"
+    },
+    {
+      "name": "civ_monte_carlo_analysis.py",
+      "size_bytes": 6846,
+      "sha256": "904e10b02d0fbcc99541c761c08f3f08beab4fbcd168beb10134fa5fb7e74c00"
+    },
+    {
+      "name": "country_metrics.csv",
+      "size_bytes": 2114,
+      "sha256": "2b794f759ac97040686bffca73f7d8c636d193a79c5eefab41f381f51f567cb8"
+    },
+    {
+      "name": "cur_civ_analysis.py",
+      "size_bytes": 15735,
+      "sha256": "fec05cfa4ba3e2ff4d726874d903cb4d61e34c282494019d88f3ee902729bd96"
+    },
+    {
+      "name": "dataset_5931.csv",
+      "size_bytes": 14775746,
+      "sha256": "a6edfd5d0da33dd6a9e3abf384afc39cc2c44b7729caecb79123b63044229e98"
+    },
+    {
+      "name": "evaluation_runner.py",
+      "size_bytes": 8889,
+      "sha256": "80608746cdee0b613826554d0c9aee39ce02a366b36105239ea512f9cefe645e"
+    },
+    {
+      "name": "exact_pass_probabilities.csv",
+      "size_bytes": 5104,
+      "sha256": "c0344403045b597777cda4da2380edbc4caa7b5047c2cd61870848796a4a982d"
+    },
+    {
+      "name": "exam_sample_original_prompt_test_results.csv",
+      "size_bytes": 828828,
+      "sha256": "e11d34f01c4203887922393f1bc94856a421fbc042bc7d2254e3e6b9edeebcf6"
+    },
+    {
+      "name": "exam_sample_regenerated_prompt_test_results.csv",
+      "size_bytes": 2005815,
+      "sha256": "18e6cbb9b53da47c955e51f0bb21afc5e4d061490d8923456fa658ccb9aef9dc"
+    },
+    {
+      "name": "excluded_71_items.csv",
+      "size_bytes": 11736,
+      "sha256": "18274fb9a6afd79058c0b675287c163e3fd5786ac2f57c93c5954b37bf613170"
+    },
+    {
+      "name": "llm_clients.py",
+      "size_bytes": 7141,
+      "sha256": "2e8801419b7ecce838b7f8807f0092d85614c9cd814d7aea02259b29714cced9"
+    },
+    {
+      "name": "majority_gpt_comparison.csv",
+      "size_bytes": 938,
+      "sha256": "693fe18961d290f93c4a638f6c93b9717f8bbe81fd37fe6e3bc1e94d6536a5ad"
+    },
+    {
+      "name": "paired_monte_carlo.csv",
+      "size_bytes": 6510,
+      "sha256": "a49175f5b211a08cc499219cb6dfa1b04ed11cb696d7b055c8c5d0c3a28d910f"
+    },
+    {
+      "name": "paired_regeneration_summary.csv",
+      "size_bytes": 243,
+      "sha256": "8334da1a8114eb2c6f8ea1f43756791e182b81d5b01ff77f5b0e9ad6b67a0c4f"
+    },
+    {
+      "name": "pipeline_common.py",
+      "size_bytes": 8496,
+      "sha256": "6b18325deac1d0d9dff5f054866fe317b0aeef8af10e2dceeb2606418ec684b7"
+    },
+    {
+      "name": "requirements-analysis.txt",
+      "size_bytes": 19,
+      "sha256": "6c7796c75d62bed74a0cf7e6da0b4fd1b8ee0cf10609d986025bb24a303d1877"
+    },
+    {
+      "name": "requirements-api.txt",
+      "size_bytes": 58,
+      "sha256": "3a2cedbdfb59e26ebcc34b22574145e075b1146b120655f7497250be8bba8150"
+    },
+    {
+      "name": "run_multikey_reevaluation.py",
+      "size_bytes": 4227,
+      "sha256": "db652b529177fe9e28e93d89428a97dfbf11a4b2290a42a695c5f1d1e2282cfe"
+    },
+    {
+      "name": "test_exam_sample_original.py",
+      "size_bytes": 912,
+      "sha256": "3d273cd2f69f21e75819fb1652076169ae253e0cb76f60d7c6de1f43192eead7"
+    },
+    {
+      "name": "test_exam_sample_regenerated.py",
+      "size_bytes": 996,
+      "sha256": "e77842b3b11c7829af420a3fd6188442b25e223e84c9afbacee5a38d37c53165"
+    },
+    {
+      "name": "test_regenerated_questions.py",
+      "size_bytes": 992,
+      "sha256": "a4453058d92e246e76ea13c7aa04dbe3279754585c676b10559c11f47e51f9ad"
+    }
+  ]
+}
